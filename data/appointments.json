@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "linkId": "1",
+    "userId": "1",
+    "attendeeName": "Jane Doe",
+    "attendeeEmail": "jane@example.com",
+    "startTime": "2025-11-08T14:00:00Z",
+    "endTime": "2025-11-08T14:15:00Z",
+    "status": "confirmed",
+    "notes": "Discuss project timeline"
+  },
+  {
+    "id": "2",
+    "linkId": "2",
+    "userId": "1",
+    "attendeeName": "Bob Johnson",
+    "attendeeEmail": "bob@example.com",
+    "startTime": "2025-11-09T10:00:00Z",
+    "endTime": "2025-11-09T10:30:00Z",
+    "status": "confirmed",
+    "notes": "Team sync meeting"
+  }
+]

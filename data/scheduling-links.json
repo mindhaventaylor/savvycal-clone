@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "userId": "1",
+    "name": "15 Minute Meeting",
+    "slug": "15min",
+    "duration": 15,
+    "description": "Quick 15 minute chat",
+    "active": true,
+    "color": "#2563eb",
+    "bookings": 24,
+    "createdAt": "2025-01-10T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "userId": "1",
+    "name": "30 Minute Meeting",
+    "slug": "30min",
+    "duration": 30,
+    "description": "Standard 30 minute meeting",
+    "active": true,
+    "color": "#16a34a",
+    "bookings": 18,
+    "createdAt": "2025-01-12T00:00:00Z"
+  },
+  {
+    "id": "3",
+    "userId": "1",
+    "name": "Discovery Call",
+    "slug": "discovery",
+    "duration": 45,
+    "description": "Initial discovery call for new clients",
+    "active": true,
+    "color": "#dc2626",
+    "bookings": 12,
+    "createdAt": "2025-01-15T00:00:00Z"
+  },
+  {
+    "id": "4",
+    "userId": "1",
+    "name": "60 Minute Consultation",
+    "slug": "60min-consult",
+    "duration": 60,
+    "description": "Extended consultation call",
+    "active": true,
+    "color": "#dc2626",
+    "bookings": 0,
+    "createdAt": "2025-11-05T23:05:37.560Z"
+  }
+]

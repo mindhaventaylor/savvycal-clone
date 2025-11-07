@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "email": "demo@savvycal.com",
+    "password": "demo123",
+    "name": "Demo User",
+    "avatar": "/images/avatar-placeholder.png",
+    "company": "SavvyCal Demo",
+    "timezone": "America/New_York",
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "id": "2",
+    "email": "john@example.com",
+    "password": "password123",
+    "name": "John Smith",
+    "avatar": "/images/avatar-placeholder.png",
+    "company": "Tech Corp",
+    "timezone": "America/Los_Angeles",
+    "createdAt": "2025-01-15T00:00:00Z"
+  },
+  {
+    "id": "3",
+    "email": "test@example.com",
+    "password": "test123",
+    "name": "Test User",
+    "company": "Test Company",
+    "avatar": "/images/avatar-placeholder.png",
+    "timezone": "America/New_York",
+    "createdAt": "2025-11-05T22:57:04.915Z"
+  }
+]

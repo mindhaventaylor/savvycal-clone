@@ -1,0 +1,16 @@
+[
+  {
+    "userId": "1",
+    "totalBookings": 54,
+    "thisWeek": 8,
+    "thisMonth": 28,
+    "topLink": "30min",
+    "averageBookingTime": "2.3 days",
+    "conversionRate": 68,
+    "recentActivity": [
+      { "type": "booking", "link": "15min", "attendee": "Jane Doe", "time": "2025-11-05T14:00:00Z" },
+      { "type": "booking", "link": "30min", "attendee": "Bob Johnson", "time": "2025-11-04T10:00:00Z" },
+      { "type": "cancellation", "link": "discovery", "attendee": "Alice Smith", "time": "2025-11-03T15:00:00Z" }
+    ]
+  }
+]
